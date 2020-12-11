@@ -9,7 +9,7 @@
 ## 功能架构
 **分层架构设计**
 
-![Architecther](https://user-images.githubusercontent.com/74651335/101877820-9178a400-3bc9-11eb-9206-fd61aac0b708.png)
+![Architecther](https://user-images.githubusercontent.com/74651335/101878197-22e81600-3bca-11eb-9686-f33da5924c09.png)
 
 架构图中`ESA HttpServer`, `Restlight Server`, `Restlight Core`, `Restlight for Spring`, `Restlight Starter`几个模块均可作为一个独立的模块使用， 满足不同场景下的需求。
 
