@@ -40,5 +40,9 @@ In microservices, it is generally expected that service is a lightweight applica
 
 ## Guide
 You may want to get started with
-- Reference Doc(English)
+- [Reference Doc(English)](https://github.com/esastack/esa-restlight/wiki/Reference-Doc(Chinese))
 - Reference Doc(Chinese)
+
+## Release Notes
+
+[Releases](https://github.com/esastack/esa-restlight/releases)
