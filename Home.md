@@ -38,11 +38,6 @@ In microservices, it is generally expected that service is a lightweight applica
 - Self-protection: Connection creation limit, Cpu Load protection
 - more ...
 
-## Guide
-You may want to get started with
-- Reference Doc(English)
-- [Reference Doc(Chinese)](https://github.com/esastack/esa-restlight/wiki/Reference-Doc(Chinese))
-
 ## Release Notes
 
 [Releases](https://github.com/esastack/esa-restlight/releases)
