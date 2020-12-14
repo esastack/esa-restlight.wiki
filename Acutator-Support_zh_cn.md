@@ -4,7 +4,7 @@ Restlight适配了[Spring Boot Actuator](https://github.com/spring-projects/spri
 
 > 仅支持`Spring Boot2X`版本
 
-### 接入方式
+### Quick Start
 
 引入Maven依赖：
 
@@ -22,3 +22,13 @@ Restlight适配了[Spring Boot Actuator](https://github.com/spring-projects/spri
 ```
 
 > Actuator的版本请配合对应的Spring Boot版本引入
+
+访问 `Get` `localhost:8080/actuator/info`返回`{}`
+
+> **注意：** Spring Boot2.0之后的Atctuator默认只开启了`info`和`health`两个接口， 可以使用`management.endpoints.web.exposure.include=info,health,foo`开启。
+
+### Content
+
+- [Restlight Endpoints扩展](https://github.com/esastack/esa-restlight/wiki/Restlight-Endpoints_zh_cn)
+- [自定义Endpoint](https://github.com/esastack/esa-restlight/wiki/Custom-Actuator-Endpoint_zh_cn)
+- [独立端口启动](https://github.com/esastack/esa-restlight/wiki/Individed-Actuator-Port_zh_cn)
