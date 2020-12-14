@@ -25,3 +25,4 @@
   - [扩展能力](https://github.com/esastack/esa-restlight/wiki/Restlight-Extension_zh_cn)
   - [Spring Boot Actuator支持](https://github.com/esastack/esa-restlight/wiki/Acutator-Support_zh_cn)
   - [Spring MVC支持](https://github.com/esastack/esa-restlight/wiki/Spring-MVC-Support_zh_cn)
+  - [Restlight Server](https://github.com/esastack/esa-restlight/wiki/Restlight-Server_zh_cn)
