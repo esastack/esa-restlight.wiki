@@ -25,13 +25,13 @@
 
 ```xml
 <dependency>
-	<groupId>esa</groupId>
+	<groupId>io.esastack</groupId>
 	<artifactId>restlight-spring</artifactId>
 	<version>${restlight.version}</version>
 </dependency>
 
 <dependency>
-	<groupId>esa</groupId>
+	<groupId>io.esastack</groupId>
 	<artifactId>restlight-springmvc-provider</artifactId>
 	<version>${restlight.version}</version>
 </dependency>

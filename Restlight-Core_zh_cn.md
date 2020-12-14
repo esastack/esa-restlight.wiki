@@ -28,12 +28,12 @@
 
 ```xml
 <dependency>
-	<groupId>esa</groupId>
+	<groupId>io.esastack</groupId>
 	<artifactId>restlight-core</artifactId>
 	<version>${restlight.version}</version>
 </dependency>
 <dependency>
-	<groupId>esa</groupId>
+	<groupId>io.esastack</groupId>
 	<artifactId>restlight-springmvc-provider</artifactId>
 	<version>${restlight.version}</version>
 </dependency>
@@ -80,12 +80,12 @@ eg.
 
 ```xml
 <dependency>
-	<groupId>esa</groupId>
+	<groupId>io.esastack</groupId>
 	<artifactId>restlight-core</artifactId>
 	<version>${restlight.version}</version>
 </dependency>
 <dependency>
-	<groupId>esa</groupId>
+	<groupId>io.esastack</groupId>
 	<artifactId>restlight-jaxrs-provider</artifactId>
 	<version>${restlight.version}</version>
 </dependency>
