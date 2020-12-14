@@ -1,7 +1,6 @@
 同Spring MVC一样，Restlight也提供了单元测试的功能，用于构造请求并将请求映射到对应的Handler，得到Handler的执行结果并测试。如果您对Spring-Test不熟悉，请参考[Spring-Testing](https://docs.spring.io/spring/docs/5.1.3.RELEASE/spring-framework-reference/testing.html#testing)。由于Restlight与Spring-web天生存在冲突，因此MockMvc的使用方式与Spring Mvc的略有差异，详情如下文所示。需要注意的是：
 - 使用MockMvc及MockMvcBuilders时请正确引入restlight包下的，而不是spring-web测试包下的。
 - 由于Restlight暂不支持RestTemplate，因此与该功能有关的测试同样暂不支持，如@AutoConfigureWebClient、@WebMvcTest等。
-- 更多MockMvc使用demo，请查看[Restlight Samples](http://gitlab.os.adc.com/oppo-open-source/esa-stack/esa-restlight-samples)。
 
 使用该功能需要额外引入如下依赖：
 ```xml
