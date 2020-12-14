@@ -27,3 +27,4 @@
   - [Spring MVC支持](https://github.com/esastack/esa-restlight/wiki/Spring-MVC-Support_zh_cn)
   - [Restlight Server](https://github.com/esastack/esa-restlight/wiki/Restlight-Server_zh_cn)
   - [Restlight Core](https://github.com/esastack/esa-restlight/wiki/Restlight-Core_zh_cn)
+  - [Restliht for Spring](https://github.com/esastack/esa-restlight/wiki/Restlight-For-Spring)
