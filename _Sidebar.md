@@ -22,5 +22,5 @@
     - [Mock测试](https://github.com/esastack/esa-restlight/wiki/Mock-MVC_zh_cn)
     - [辅助配置](https://github.com/esastack/esa-restlight/wiki/Config-Support_zh_cn)
     - [配置一览](https://github.com/esastack/esa-restlight/wiki/Config-Overview_zh_cn)
-
+  - [扩展能力](https://github.com/esastack/esa-restlight/wiki/Restlight-Extension_zh_cn)
 
