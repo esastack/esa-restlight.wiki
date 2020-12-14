@@ -13,7 +13,7 @@
 </dependency>
 
 <dependency>
-    <groupId>esa</groupId>
+    <groupId>io.esastack</groupId>
     <artifactId>restlight-test-starter</artifactId>
     <scope>test</scope>
     <version>${restlight.version}</version>
