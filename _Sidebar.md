@@ -4,7 +4,7 @@
   - [Architecture](https://github.com/esastack/esa-restlight/wiki/Architecture_zh_cn)
   - [Threading Model](https://github.com/esastack/esa-restlight/wiki/Threading-Model_zh_cn)
   - [Restlight Starter(Spring Boot场景)](https://github.com/esastack/esa-restlight/wiki/Restlight-Starter_zh_cn)
-    - [线程调度](https://github.com/esastack/esa-restlight/wiki/Thread-Shceduling_zh_cn)
+    - [线程调度](https://github.com/esastack/esa-restlight/wiki/Thread-Scheduling_zh_cn)
     - [Filter](https://github.com/esastack/esa-restlight/wiki/Filter_zh_cn)
     - [拦截器](https://github.com/esastack/esa-restlight/wiki/Interceptor_zh_cn)
     - [全局异常处理](https://github.com/esastack/esa-restlight/wiki/Exception-Resolver_zh_cn)
