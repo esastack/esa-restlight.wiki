@@ -1,4 +1,4 @@
-# Thread-Shceduling
+# Thread-Scheduling
 
 ![threadingmodel.png](img/ThreadingModel.png)
 
