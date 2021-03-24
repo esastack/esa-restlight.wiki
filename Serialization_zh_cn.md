@@ -98,7 +98,7 @@ public HttpBodySerializer protoBufBodySerializer() {
 
 直接注入两个序列化器即可。
 
-上面的配置当MediaType（请求对应`ContentType`, 响应对应`Accept`）为`application/json`时使用ProtoBuf序列化,  为`application/x-protobuf`时使用ProtoBuf序列化.
+上面的配置当MediaType（请求对应`ContentType`, 响应对应`Accept`）为`application/json`时使用JSON序列化,  为`application/x-protobuf`时使用ProtoBuf序列化.
 
 ### 兼容Spring Boot标准
 
